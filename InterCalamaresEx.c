@@ -19,7 +19,7 @@ main(void)
 		InterCalamar[i+1+i] = Calamar[i];
 	}
 	
-	for  (i = 0; i < 10; i++)
+	for  (i = 0; i < 20; i++)
 	{
 		printf("%d ", InterCalamar[i]);
 	}
