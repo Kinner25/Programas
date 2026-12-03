@@ -11,7 +11,6 @@ main(void)
 		printf("Diz o %dº valor do segundo vetor", i + 1);
 		scanf_s("%d", &Calamar[i]);
 	}
-
 	for (i = 0; i < 10; i++)
 	{
 		InterCalamar[i+i] = Inter[i];
