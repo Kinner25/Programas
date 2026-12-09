@@ -1,0 +1,33 @@
+#include <stdio.h>
+main(void) {
+	int cabeçabrito, cesto[20], i, ganhar, vence, cimamédia[20], cabeçabritovez[20], total=0;
+float media;
+	for( i = 0; i < 20; i++) {
+	printf("Diz quantas meias o %dº concorrente acertou no cesto e a seguir diz quantas ele acertou no arbitro. ", i);
+		scanf_s("%d" , &cesto[i]);
+		scanf_s("%d" , &cabeçabrito);
+		if(ganhar < cesto) {
+		vence = i + 1;
+		}
+		total = total + cesto;
+		if(cabeçabrito > 0) {
+		cabeçabritovez[i] = 1;
+		}
+	}
+	media = total \ 20;
+	for(i=0; i<20; i++){
+		if(cesto[i] > media) {
+			cimamedia[i] = 1;
+			}
+	}
+	printf("O vencedor foi o jogador %d", vence);
+	for(i=0; i<20; i++){
+		if(cimamedia[i]==1) {
+			printf("o jogador %d ficou acima da media\n", i);
+			}	
+		if(cabeçabritovez[i]==1) {
+			printf("o jogador %d atirou à cabeça do árbitro\n", i);
+			}
+	}
+	return 0;
+}
